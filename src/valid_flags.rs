@@ -23,6 +23,7 @@ use crate::constants::NodeId;
 
 /// Maintains a collection of N boolean flags that can efficiently be reset by incrementing a
 /// single integer
+#[derive(Clone, Debug)]
 pub struct ValidFlags {
     valid_flags: Vec<u32>,
     valid_flag: u32,

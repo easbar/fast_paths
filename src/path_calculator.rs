@@ -29,6 +29,7 @@ use crate::heap_item::HeapItem;
 use crate::shortest_path::ShortestPath;
 use crate::valid_flags::ValidFlags;
 
+#[derive(Clone, Debug)]
 pub struct PathCalculator {
     num_nodes: usize,
     data_fwd: Vec<Data>,
@@ -375,6 +376,7 @@ impl PathCalculator {
     }
 }
 
+#[derive(Clone, Debug)]
 struct Data {
     settled: bool,
     weight: Weight,
