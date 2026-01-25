@@ -154,7 +154,7 @@ impl PreparationGraph {
     }
 }
 
-#[derive(Clone)]
+#[derive(Clone, Debug)]
 pub struct Arc {
     pub adj_node: NodeId,
     pub weight: Weight,
